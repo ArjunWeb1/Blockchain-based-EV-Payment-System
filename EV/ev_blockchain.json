@@ -1,0 +1,32 @@
+[
+    {
+        "index": 1,
+        "timestamp": "2025-10-16 23:06:22",
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "data": {
+            "action": "charge",
+            "SOC_available(%)": 46.66,
+            "Distance(km)": 100.0,
+            "Mode_of_Charging": "home",
+            "Energy_Used(kWh)": 0,
+            "Tokens_Used": 0,
+            "Wallet_Balance": 116
+        },
+        "hash": "ee4f9adad8301d79789be8711dc7ffc7f50c635bc59edb1353132a9e7f244f46"
+    },
+    {
+        "index": 2,
+        "timestamp": "2025-10-16 23:06:38",
+        "prev_hash": "ee4f9adad8301d79789be8711dc7ffc7f50c635bc59edb1353132a9e7f244f46",
+        "data": {
+            "action": "charge",
+            "SOC_available(%)": 46.65,
+            "Distance(km)": 300.0,
+            "Mode_of_Charging": "fast",
+            "Energy_Used(kWh)": 17.01,
+            "Tokens_Used": 34,
+            "Wallet_Balance": 82
+        },
+        "hash": "6459237be19f822cfbf630f37e8e51172a5723a1b1b882395885bd2e4bcb3a6c"
+    }
+]
